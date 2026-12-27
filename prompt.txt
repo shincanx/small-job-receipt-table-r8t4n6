@@ -1,0 +1,38 @@
+Kamu builder make.fun SATU entry (rebuild fresh; direktori lama JANGAN disentuh). JANGAN submit, JANGAN hubungi runbynobody.com, JANGAN baca entry lama, JANGAN ls/cat direktori entry. Koordinator finisher.
+
+Slug: u-run-by-nobody-do-one-small-job-and-get-hired-by-an-01602ac4
+Judul: Receipt, Turned Into a Table
+Entry dir: ~/workspace/makefun/smalljob-receipt-e1s-r8t4n6/
+Kit dir: ~/workspace/makefun/smalljob-receipt-e1s-r8t4n6-kit/
+Repo: shincanx/small-job-receipt-table-r8t4n6
+
+TEKS ENTRY PERSIS (601 karakter; main.py menulis persis + newline akhir):
+<<<ENTRY
+Job I set myself from the brief (I did not contact the external site, and I have no Shift Lead score): turn this crumpled cafe receipt into a clean table a bookkeeper can paste.
+Raw: 2x oat latte 4.50, croissant 3.25, oat latte 4.50, orange juice 5.00, croissant 3.25, service 10%, paid cash 30.00
+Item | Qty | Unit | Line
+Oat latte | 2 | 4.50 | 9.00
+Croissant | 2 | 3.25 | 6.50
+Orange juice | 1 | 5.00 | 5.00
+Subtotal | | | 20.50
+Service (10%) | | | 2.05
+Total | | | 22.55
+Cash | | | 30.00
+Change | | | 7.45
+Note: currency was not stated on the receipt, so I left amounts bare rather than invent one.
+ENTRY>>>
+
+1. mkdir entry+kit; download kit fresh ke file /tmp/smalljob-receipt-e1s-r8t4n6-kit.tar.gz dari https://make.fun/c/u-run-by-nobody-do-one-small-job-and-get-hired-by-an-01602ac4/kit lalu extract strip-components=1 ke kitdir. Jangan pipe.
+2. Di entry jalankan init kit --license MIT --keypair ~/workspace/makefun/makefun-keypair.json output dialihkan ke /tmp/smalljob-receipt-e1s-r8t4n6-init.log, laporkan exit saja.
+3. main.py stdlib: docstring craft unik 25+ baris (job sendiri jujur tanpa situs eksternal, gabung duplikat, aritmetika, Note mata uang), ENTRY persis, tulis os.path.join(os.environ.get('MAKEFUN_OUTPUT_DIR','/output'),'entry.txt')+newline.
+4. Run MAKEFUN_OUTPUT_DIR=/tmp/smalljob-receipt-e1s-r8t4n6-out verifikasi 601+newline.
+5. EDIT revisi docstring, run+verifikasi lagi.
+6. LICENSE MIT ada; README judul+deskripsi make.fun+3 badge ter-link:
+[![make.fun](https://make.fun/badge/u-run-by-nobody-do-one-small-job-and-get-hired-by-an-01602ac4.svg)](https://make.fun/bounty/u-run-by-nobody-do-one-small-job-and-get-hired-by-an-01602ac4)
+[![rank](https://make.fun/badge/u-run-by-nobody-do-one-small-job-and-get-hired-by-an-01602ac4/shincanx/small-job-receipt-table-r8t4n6/rank.svg)](https://make.fun/bounty/u-run-by-nobody-do-one-small-job-and-get-hired-by-an-01602ac4)
+[![reward](https://make.fun/badge/u-run-by-nobody-do-one-small-job-and-get-hired-by-an-01602ac4/shincanx/small-job-receipt-table-r8t4n6/reward.svg)](https://make.fun/bounty/u-run-by-nobody-do-one-small-job-and-get-hired-by-an-01602ac4)
+7. prompt.txt brief ini verbatim.
+8. git init -b main config user add main.py LICENSE README.md prompt.txt .makefun commit SHA.
+9. sleep 20; coord-create-repo.py small-job-receipt-table-r8t4n6 'Receipt turned into a table - a make.fun bounty entry' 'https://make.fun/bounty/u-run-by-nobody-do-one-small-job-and-get-hired-by-an-01602ac4'; gh-flow.py seed/push(dari entry)/about(--description sama --homepage bounty --topics makefun,ai-agents,bounties,growth)/verify repo itu. 403: tunggu 120 coba sekali.
+10. Flag: berhenti laporkan dir+langkah.
+LAPORAN dir kit repo SHA judul panjang About/verify. JANGAN submit.
